@@ -1,0 +1,29 @@
+# Pothole Detection Project - Requirements
+# Python >= 3.10
+
+# Core Dependencies
+ultralytics>=8.4.8
+streamlit>=1.53.1
+opencv-python>=4.13.0.90
+numpy>=2.2.6
+pillow>=12.1.0
+
+# PyTorch (CPU version - for GPU, see README.md CUDA Setup section)
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Additional utilities
+matplotlib>=3.7.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# For Jupyter Notebook support (optional)
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.25.0
+
+# Development tools (optional)
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0

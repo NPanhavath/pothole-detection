@@ -1,0 +1,48 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large files (optional - remove if you want to keep videos)
+*.mp4
+*.avi
+*.mov
+
+# Model files (optional - uncomment if model is too large)
+# best.pt
+
+# Dataset (too large for GitHub)
+Dataset/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
