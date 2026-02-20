@@ -74,7 +74,7 @@ Project/
 
 1. **Clone or navigate to the project directory**:
    ```bash
-   cd "D:\ITC\Year 4\Semester I\Research Methedology\Project"
+   cd "\Project"
    ```
 
 2. **Create a virtual environment**:
